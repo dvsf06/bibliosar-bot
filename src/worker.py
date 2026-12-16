@@ -107,7 +107,7 @@ async def sync_prenotazioni_db():
     api_client = BibliosarAPI()
 
     for user_id in users:
-        preno_api = await api_client.get_prenotazioni_attive(user_id)
+        preno_api = await api_client.get_prenotazioni_attive(telegramId=user_id)
         print("DEBUG: ")
         print(preno_api)
         preno_api = json.loads(preno_api)["PRENOTAZIONI"]
