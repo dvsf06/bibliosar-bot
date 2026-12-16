@@ -1,0 +1,109 @@
+
+
+
+Disponibilità a ts 1768302128.8639758:
+[]
+
+
+Disponibilita a ts 1768302158.6908417:
+[]
+
+
+Disponibilita a ts 1768302227.3998516:
+[]
+
+
+Disponibilita a ts 1768303525.8047035:
+[]
+
+
+Disponibilita a ts 1768304766.7187002:
+[]
+
+
+Disponibilita a ts 1768306019.4544368:
+[]
+
+
+Disponibilita a ts 1768307310.78091:
+[]
+
+
+Disponibilita a ts 1768308558.5951235:
+[]
+
+
+Disponibilita a ts 1768309776.9913375:
+[]
+
+
+Disponibilita a ts 1768312885.9044254:
+[{'ora_a': '17:00', 'ora_da': '14:00', 'giorno': '13/01/2026', 'label': '14:00 - 17:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768314096.6556263:
+[]
+
+
+Disponibilita a ts 1768315392.6587014:
+[]
+
+
+Disponibilita a ts 1768316617.83532:
+[{'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '13/01/2026', 'label': '17:00 - 20:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768317864.626555:
+[]
+
+
+Disponibilita a ts 1768319110.2434442:
+[]
+
+
+Disponibilita a ts 1768320328.2430694:
+[{'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '13/01/2026', 'label': '17:00 - 20:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768321543.848259:
+[{'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '13/01/2026', 'label': '17:00 - 20:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768322857.89652:
+[{'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '13/01/2026', 'label': '17:00 - 20:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768324156.310393:
+[{'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '13/01/2026', 'label': '17:00 - 20:00 (1 posti disponibili)', 'dispo': 1}]
+
+
+Disponibilita a ts 1768325390.1554089:
+[]
+
+
+Disponibilita a ts 1768326629.514703:
+[]
+
+
+Disponibilita a ts 1768327839.1320896:
+[]
+
+
+Disponibilita a ts 1768329090.6872275:
+[]
+
+
+Disponibilita a ts 1768330341.0760996:
+[]
+
+
+Disponibilita a ts 1768331547.1015267:
+[]
+
+
+Disponibilita a ts 1768332864.7238977:
+[]
+
+
+Disponibilita a ts 1768917562.7497368:
+[{'ora_a': '11:00', 'ora_da': '08:00', 'giorno': '21/01/2026', 'label': '08:00 - 11:00 (3 posti disponibili)', 'dispo': 3}, {'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '21/01/2026', 'label': '17:00 - 20:00 (2 posti disponibili)', 'dispo': 2}, {'ora_a': '11:00', 'ora_da': '08:00', 'giorno': '22/01/2026', 'label': '08:00 - 11:00 (12 posti disponibili)', 'dispo': 12}, {'ora_a': '14:00', 'ora_da': '11:00', 'giorno': '22/01/2026', 'label': '11:00 - 14:00 (8 posti disponibili)', 'dispo': 8}, {'ora_a': '17:00', 'ora_da': '14:00', 'giorno': '22/01/2026', 'label': '14:00 - 17:00 (7 posti disponibili)', 'dispo': 7}, {'ora_a': '20:00', 'ora_da': '17:00', 'giorno': '22/01/2026', 'label': '17:00 - 20:00 (9 posti disponibili)', 'dispo': 9}]

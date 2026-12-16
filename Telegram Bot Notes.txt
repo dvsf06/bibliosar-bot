@@ -1,0 +1,23 @@
+API TOKEN: 8587150754:AAGmW1cp9r-uXmC7JP0STtzQGuqJjvawN0Y
+
+Bot username: bibliosar_bot
+Bot link: https://t.me/bibliosar_bot
+
+Orari disponibilità biblio:
+    Ingegneria (ID: 1721, 16 posti su prenotazione):
+        Lun: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Mar: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Mer: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Gio: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Ven: 8:00-11:00, 11:00:14:00
+        Sab: Nessuno
+        Dom: Nessuno
+
+    Scienze umane Dante (ID: 1771, 36 posti su prenotazione):
+        Lun: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Mar: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Mer: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Gio: 8:00-11:00, 11:00:14:00, 14:00-17:00, 17:00-20:00
+        Ven: 8:00-11:00, 11:00:14:00
+        Sab: Nessuno
+        Dom: Nessuno
