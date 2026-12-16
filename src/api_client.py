@@ -33,6 +33,9 @@ class BibliosarAPI:
         req_data = self._get_standard_body(user_secrets)
         req_data["ac"] = "prenoSale"
 
+        print("GET REQUEST:")
+        print(req_data)
+
         client = httpx.AsyncClient()
         resp = await client.post(self.url, data=req_data)
         return resp.text
