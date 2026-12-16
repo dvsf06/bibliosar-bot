@@ -108,6 +108,8 @@ async def sync_prenotazioni_db():
 
     for user_id in users:
         preno_api = await api_client.get_prenotazioni_attive(user_id)
+        print("DEBUG: ")
+        print(preno_api)
         preno_api = json.loads(preno_api)["PRENOTAZIONI"]
         await db.update_prenotazioni(user_id, preno_api)
     print(f"{time.time()} - pren db sync")
