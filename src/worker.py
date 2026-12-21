@@ -37,6 +37,7 @@ async def main_loop():
     global update_plan_tasks_interval
 
     if(last_db_update == 0 or current_ts > next_db_update):
+        print("SYNC")
         last_db_update = current_ts
         next_db_update = get_next_update(last_db_update, db_update_interval, jitter_percent)
         await sync_prenotazioni_db()
@@ -47,6 +48,7 @@ async def main_loop():
         await update_plan_tasks()
 
     if(last_radar_check == 0 or current_ts > next_radar_check):
+        print("CHECKING RADAR")
         last_radar_check = current_ts
         next_radar_check = get_next_update(last_radar_check, radar_check_interval, jitter_percent)
         await check_radar()    
@@ -88,14 +90,17 @@ async def update_plan_tasks():
     users = await db.get_users_whitelist()
 
     for telegramId in users:
+
         #elimina i task precedenti
         old_tasks = await db.get_plan_tasks(telegramId)
         for task in old_tasks:
+
             await db.delete_task(task[0])
 
         #crea i nuovi task
         plans = await db.get_week_plan(telegramId)
         for plan in plans:
+
             date = Utils.daynumber_to_closest_date(plan[8])
             doesExist = await db.does_task_exist(date, plan[6], telegramId)
             if not doesExist:
